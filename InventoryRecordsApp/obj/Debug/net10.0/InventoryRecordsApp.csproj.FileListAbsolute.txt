@@ -1,0 +1,14 @@
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\bin\Debug\net10.0\InventoryRecordsApp.exe
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\bin\Debug\net10.0\InventoryRecordsApp.deps.json
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\bin\Debug\net10.0\InventoryRecordsApp.runtimeconfig.json
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\bin\Debug\net10.0\InventoryRecordsApp.dll
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\bin\Debug\net10.0\InventoryRecordsApp.pdb
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\InventoryRecordsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\InventoryRecordsApp.AssemblyInfoInputs.cache
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\InventoryRecordsApp.AssemblyInfo.cs
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\InventoryRecordsApp.csproj.CoreCompileInputs.cache
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\InventoryRecordsApp.dll
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\refint\InventoryRecordsApp.dll
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\InventoryRecordsApp.pdb
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\InventoryRecordsApp.genruntimeconfig.cache
+C:\Users\astyt\dcit318-assignment3-22238344\InventoryRecordsApp\obj\Debug\net10.0\ref\InventoryRecordsApp.dll
