@@ -1,0 +1,3 @@
+101, Kofi Asante, 84
+102, Esi Boateng, 45
+103, Yaw Osei
