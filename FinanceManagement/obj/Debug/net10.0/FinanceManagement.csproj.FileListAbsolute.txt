@@ -1,0 +1,14 @@
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\bin\Debug\net10.0\FinanceManagement.exe
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\bin\Debug\net10.0\FinanceManagement.deps.json
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\bin\Debug\net10.0\FinanceManagement.runtimeconfig.json
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\bin\Debug\net10.0\FinanceManagement.dll
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\bin\Debug\net10.0\FinanceManagement.pdb
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\FinanceManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\FinanceManagement.AssemblyInfoInputs.cache
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\FinanceManagement.AssemblyInfo.cs
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\FinanceManagement.csproj.CoreCompileInputs.cache
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\FinanceManagement.dll
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\refint\FinanceManagement.dll
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\FinanceManagement.pdb
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\FinanceManagement.genruntimeconfig.cache
+C:\Users\astyt\dcit318-assignment3-22238344\FinanceManagement\obj\Debug\net10.0\ref\FinanceManagement.dll
